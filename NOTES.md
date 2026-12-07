@@ -1,0 +1,8 @@
+- Fresher detection used the last range number, excluding valid 0–2 and 1–3 year roles.
+- City aliases and duplicate keys were case-sensitive.
+- Updated experience parsing to use the lowest (first) number.
+- Made city normalization and duplicate matching case-insensitive.
+- Duplicate identity uses normalized company, title and city; URL tracking data is irrelevant.
+- Added search() with optional city/title filters and newest-first ordering.
+- Added a dependency-free GET /jobs endpoint; q maps to role_contains.
+- Kept the original tests unchanged and avoided adding framework dependencies.
